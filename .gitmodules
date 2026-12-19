@@ -1,0 +1,3 @@
+[submodule ".claude/skills/kubai-icons"]
+	path = .claude/skills/kubai-icons
+	url = https://github.com/kubai087/kubai-icons

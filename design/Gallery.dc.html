@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>C. 무드보드 갤러리</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#C23A66}a:hover{color:#8F2349}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 960px; box-sizing: border-box; background: #FFFFFF; color: #161416; font-family: 'IBM Plex Sans KR', sans-serif; display: flex; flex-direction: column; position: relative">
+<div style="padding: 20px 18px 14px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="width: 64px; height: 64px; border-radius: 50%; background: #F6E3E8; display: flex; align-items: center; justify-content: center; font: 700 22px 'IBM Plex Sans KR'; color: #C23A66">S</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<h1 style="margin: 0; font: 700 20px 'IBM Plex Sans KR'">sol.favorites</h1>
+<span style="font: 400 13px 'IBM Plex Sans KR'; color: #615B60">블로그 글이 올라오면 여기 한 칸씩 쌓여요</span>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: center">
+<div><b style="display: block; font: 700 17px 'IBM Plex Sans KR'">2</b><span style="font: 400 12px 'IBM Plex Sans KR'; color: #615B60">향수</span></div>
+<div><b style="display: block; font: 700 17px 'IBM Plex Sans KR'">0</b><span style="font: 400 12px 'IBM Plex Sans KR'; color: #615B60">발레</span></div>
+<div><b style="display: block; font: 700 17px 'IBM Plex Sans KR'">0</b><span style="font: 400 12px 'IBM Plex Sans KR'; color: #615B60">영화</span></div>
+<div><b style="display: block; font: 700 17px 'IBM Plex Sans KR'">0</b><span style="font: 400 12px 'IBM Plex Sans KR'; color: #615B60">음악·책</span></div>
+</div>
+<div style="display: flex; gap: 8px; overflow-x: auto">
+<a href="#" style="flex: none; text-decoration: none; background: #161416; color: #FFFFFF; padding: 9px 16px; border-radius: 999px; font: 500 13px 'IBM Plex Sans KR'">전체</a>
+<a href="#" style="flex: none; text-decoration: none; border: 1px solid #DAD5D8; color: #161416; padding: 9px 16px; border-radius: 999px; font: 500 13px 'IBM Plex Sans KR'">#향수</a>
+<a href="#" style="flex: none; text-decoration: none; border: 1px solid #DAD5D8; color: #161416; padding: 9px 16px; border-radius: 999px; font: 500 13px 'IBM Plex Sans KR'">#발레</a>
+<a href="#" style="flex: none; text-decoration: none; border: 1px solid #DAD5D8; color: #161416; padding: 9px 16px; border-radius: 999px; font: 500 13px 'IBM Plex Sans KR'">#영화</a>
+<a href="#" style="flex: none; text-decoration: none; border: 1px solid #DAD5D8; color: #161416; padding: 9px 16px; border-radius: 999px; font: 500 13px 'IBM Plex Sans KR'">#음악</a>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px">
+<a href="#" aria-label="향수 글" style="aspect-ratio: 1 / 1; background: #F1ECE6; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><img src="/_blob/dc7400185e5c0a64074fa2d84f4459a5" alt="" style="height: 82%; object-fit: contain"></a>
+<a href="#" aria-label="향수 글" style="aspect-ratio: 1 / 1; background: #F2ECE3; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><img src="/_blob/f81fc403defe8cb607b0f6db6f60493e" alt="" style="height: 82%; object-fit: contain"></a>
+<a href="#" aria-label="발레 글" style="aspect-ratio: 1 / 1; background: #F6E3E8; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><svg width="46" height="62" viewBox="0 0 70 100" fill="none" stroke="#7B7478" stroke-width="2.4" aria-hidden="true"><path d="M20 6c4 8 26 8 30 0l12 14-8 10v64H16V30L8 20Z"/></svg><span style="position: absolute; right: 5px; bottom: 5px; font: 500 10px 'IBM Plex Sans KR'; color: #7B7478">샘플</span></a>
+<a href="#" aria-label="영화 글" style="aspect-ratio: 1 / 1; background: #E4ECF3; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><svg width="46" height="62" viewBox="0 0 70 100" fill="none" stroke="#7B7478" stroke-width="2.4" aria-hidden="true"><rect x="3" y="20" width="64" height="42" rx="3"/><path d="M3 32h64M14 20l8 12M30 20l8 12M46 20l8 12"/></svg><span style="position: absolute; right: 5px; bottom: 5px; font: 500 10px 'IBM Plex Sans KR'; color: #7B7478">샘플</span></a>
+<a href="#" aria-label="음악 글" style="aspect-ratio: 1 / 1; background: #ECE6F2; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><svg width="46" height="62" viewBox="0 0 70 100" fill="none" stroke="#7B7478" stroke-width="2.4" aria-hidden="true"><circle cx="35" cy="45" r="26"/><circle cx="35" cy="45" r="7"/></svg><span style="position: absolute; right: 5px; bottom: 5px; font: 500 10px 'IBM Plex Sans KR'; color: #7B7478">샘플</span></a>
+<a href="#" aria-label="책 글" style="aspect-ratio: 1 / 1; background: #EEF1E4; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><svg width="46" height="62" viewBox="0 0 70 100" fill="none" stroke="#7B7478" stroke-width="2.4" aria-hidden="true"><path d="M10 20h22q3 0 3 3v52q0-3-3-3H10ZM60 20H38q-3 0-3 3v52q0-3 3-3h22Z"/></svg><span style="position: absolute; right: 5px; bottom: 5px; font: 500 10px 'IBM Plex Sans KR'; color: #7B7478">샘플</span></a>
+<a href="#" aria-label="발레 글" style="aspect-ratio: 1 / 1; background: #F6EEE0; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><svg width="46" height="62" viewBox="0 0 70 100" fill="none" stroke="#7B7478" stroke-width="2.4" aria-hidden="true"><path d="M15 30h40l-4 40H19Z"/><path d="M22 30c0-14 26-14 26 0"/></svg><span style="position: absolute; right: 5px; bottom: 5px; font: 500 10px 'IBM Plex Sans KR'; color: #7B7478">샘플</span></a>
+<a href="#" aria-label="영화 글" style="aspect-ratio: 1 / 1; background: #E4ECF3; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><svg width="46" height="62" viewBox="0 0 70 100" fill="none" stroke="#7B7478" stroke-width="2.4" aria-hidden="true"><rect x="3" y="20" width="64" height="42" rx="3"/><path d="M3 32h64M14 20l8 12M30 20l8 12M46 20l8 12"/></svg><span style="position: absolute; right: 5px; bottom: 5px; font: 500 10px 'IBM Plex Sans KR'; color: #7B7478">샘플</span></a>
+<a href="#" aria-label="발레 글" style="aspect-ratio: 1 / 1; background: #F6E3E8; display: flex; align-items: center; justify-content: center; position: relative; text-decoration: none"><svg width="46" height="62" viewBox="0 0 70 100" fill="none" stroke="#7B7478" stroke-width="2.4" aria-hidden="true"><path d="M20 6c4 8 26 8 30 0l12 14-8 10v64H16V30L8 20Z"/></svg><span style="position: absolute; right: 5px; bottom: 5px; font: 500 10px 'IBM Plex Sans KR'; color: #7B7478">샘플</span></a>
+</div>
+<div style="margin-top: 22px; border-radius: 22px 22px 0 0; background: #FFFFFF; box-shadow: 0 -10px 30px -12px rgba(20,10,15,.25); padding: 10px 18px 26px; display: flex; flex-direction: column; gap: 10px">
+<div style="width: 40px; height: 4px; border-radius: 2px; background: #DAD5D8; align-self: center"></div>
+<div style="font: 500 12px 'IBM Plex Sans KR'; color: #615B60">한 칸을 누르면 이렇게 열려요</div>
+<div style="display: flex; gap: 14px; align-items: center">
+<div style="width: 88px; height: 88px; background: #F1ECE6; display: flex; align-items: center; justify-content: center; flex: none"><img src="/_blob/dc7400185e5c0a64074fa2d84f4459a5" alt="바이레도 카사블랑카 릴리 병" style="height: 76px; object-fit: contain"></div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<b style="font: 700 17px 'IBM Plex Sans KR'">카사블랑카 릴리</b>
+<span style="font: 400 13px 'IBM Plex Sans KR'; color: #615B60">Byredo · 12월 8일 · #향수 #플로럴</span>
+</div>
+</div>
+<p style="margin: 0; font: 400 14px/1.65 'IBM Plex Sans KR'; color: #3A3538">글 첫 부분 요약과 사진 몇 장이 같이 보여요. 더 읽고 싶으면 원문으로 넘어가요.</p>
+<a href="#" style="align-self: stretch; text-align: center; text-decoration: none; background: #C23A66; color: #FFFFFF; padding: 13px; border-radius: 12px; font: 700 15px 'IBM Plex Sans KR'">블로그에서 이어 읽기</a>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":960}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
