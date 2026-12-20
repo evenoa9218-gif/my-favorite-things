@@ -1,3 +1,6 @@
 [submodule ".claude/skills/kubai-icons"]
 	path = .claude/skills/kubai-icons
 	url = https://github.com/kubai087/kubai-icons
+[submodule ".claude/skills/apple-design"]
+	path = .claude/skills/apple-design
+	url = https://github.com/dickwu/apple-design-skill
